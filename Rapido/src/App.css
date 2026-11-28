@@ -14,7 +14,7 @@
     z-index: 1000;
     display: flex;
     align-items: center;
-    gap: 100px;
+    gap: 10px;
 }
 
 .navLinks {
@@ -69,4 +69,130 @@
    color: white;
    background-color: black;
    font-size: 18px;
+}
+
+/* Footer */
+/* .footercontainer{
+    color: white;
+    position: relative;
+    background-color: black;
+    width: 100%;
+    height: 350px;
+}
+.footer {
+    position: relative;
+    width: 100%;
+    height: 150px;
+}
+.div1{ 
+    width: 200px;
+    position: absolute;
+    top: 200px;
+    left: 80px;
+}
+.div2{
+    position: absolute;
+    top: 50px;
+    left: 350px;
+}
+.div3{
+    position: absolute;
+    top: 50px;
+    left: 600px;
+    list-style-type: none;
+}
+
+.div4{
+    position: absolute;
+    top: 50px;
+    left: 750px;
+    list-style-type: none;
+}
+.div5{
+    position: absolute;
+    top: 50px;
+    left: 1100px;
+    size: 100px;
+}
+a{
+    text-decoration: none;
+    color: white;
+    font-family: 'roboto';
+}
+img{
+    width: 180px;
+}
+.copy{
+    position: absolute;
+    bottom: 10px;
+    left: 50%;
+    color: white;
+} */
+body{
+    margin: 0;
+    padding: 0;
+}
+.footercontainer {
+    background-color: black;
+    color: white;
+    width: 100%;
+    min-height: 450px;
+    position: relative;
+    margin-top: 500px;
+}
+
+.footer {
+    display: flex;
+    justify-content: space-around;
+    align-items: flex-start;
+    padding: 20px 10px;
+    gap: 0px;
+}
+
+.div1, .div2, .div3, .div4, .div5 {
+    position: static;
+}
+
+.div1 { width: 200px; }
+.div2 { width: 200px; }
+.div3 { width: 130px; }
+.div4 { width: 300px; }
+.div5 { width: 180px; }
+
+.footer a {
+    color: white;
+    text-decoration: none;
+    font-family: 'Roboto', sans-serif;
+}
+
+.footer img {
+    width: 150px;
+}
+
+.footer li {
+    list-style: none;
+    margin-bottom: 12px;
+}
+
+.div5 i {
+    font-size: 22px;
+    margin-right: 15px;
+}
+
+.copy {
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
+
+.copy h2 {
+    font-size: 16px;
+}
+.footer a:hover {
+    color: yellow;
+    cursor: pointer;
+}
+.div5 i:hover {
+    color: yellow;
+    cursor: pointer;
 }
