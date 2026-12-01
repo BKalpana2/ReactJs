@@ -1,15 +1,28 @@
-import React from 'react'
+import React from "react";
+import { Link } from "react-router-dom";
 
 function Navbar() {
   return (
-    <div className='navContainer'>
-        <i class="fa-solid fa-briefcase-medical"></i>
-        <span> Doctors App</span>
-    <div className='nav'>
-      <button className='btn'>Home</button>
-      <button className='btn'>Add Doctor</button>
-    </div>
-    </div>
-  )
+    <nav className="navbar navbar-dark bg-primary px-5">
+
+      <Link to="/" className="navbar-brand fw-bold fs-3">
+        Doctor App
+      </Link>
+
+      <div className="d-flex gap-3">
+
+        <Link to="/" className="btn btn-light">
+          Home
+        </Link>
+
+        <Link to="/add-doctor" className="btn btn-warning">
+          Add Doctor
+        </Link>
+
+      </div>
+
+    </nav>
+  );
 }
-export default Navbar
+
+export default Navbar;

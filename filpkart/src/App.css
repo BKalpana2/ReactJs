@@ -1,4 +1,4 @@
-.navbar{
+/* .navbar{
   position: relative;
 }
 .nav{
@@ -42,7 +42,7 @@ footer {
 
 
 /* doctors */
-* {
+/* * {
   margin: 0px;
   padding: 0px;
   box-sizing: border-box;
@@ -78,7 +78,7 @@ footer {
 
 .container {
   position: relative;
-}
+} */
 
 /* Individual Card */
 .card {
@@ -92,7 +92,7 @@ footer {
 }
 
 /* Image and Details */
-.cardInfo {
+/* .cardInfo {
   display: flex;
   align-items: center;
   gap: 20px;
@@ -106,10 +106,10 @@ footer {
 
 .btn1 {
   margin: 10px;
-}
+} */
 
 /* View Details Button */
-.btn2 {
+/* .btn2 {
   width: 100%;
   padding: 8px;
   border: 2px solid black;
@@ -118,25 +118,25 @@ footer {
   color: white;
   text-align: center;
   margin-top: auto;
-}
+} */
 
 /* All Cards Arrangement */
-.cardContainer {
+/* .cardContainer {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
   gap: 20px;
   max-width: 1250px;
   margin: 100px auto 0;
   padding: 20px;
-}
+} */
 
 /* Fourth Card */
-.card:nth-child(4) {
+/* .card:nth-child(4) {
   grid-column: 2;
-}
+} */
 
 /* Responsive */
-@media (max-width: 768px) {
+/* @media (max-width: 768px) {
   .cardContainer {
     grid-template-columns: repeat(2, 1fr);
   }
@@ -202,4 +202,113 @@ button {
 
 h2 {
   margin: 20px 0;
+} */ 
+
+/* Doctor's Api */
+/* body {
+    background-color: lightgray;
+    font-family: Arial, sans-serif;
+}
+
+.container {
+    text-align: center;
+    padding: 20px;
+}
+
+h1 {
+    color: darkblue;
+    margin-bottom: 25px;
+}
+
+.doctor-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.doctor-card {
+    width: 250px;
+    background-color: white;
+    padding: 20px;
+    border: 1px solid gray;
+    border-radius: 10px;
+    box-shadow: 2px 2px 5px gray;
+}
+
+.doctor-card h2 {
+    color: blue;
+    margin-bottom: 15px;
+}
+
+.doctor-card p {
+    text-align: left;
+    margin: 10px;
+    color: black;
+} */
+
+
+/* Doctors Api */
+/* .nav{
+ position: relative;
+ background-color: rgba(0, 0, 0, 0.802);
+ width: 100%;
+ height: 35px;
+ color: white;
+ padding-top: 10px;
+}
+.btn1{
+  position: absolute;
+  top: 10px;
+  right: 120px;
+  text-decoration: none;
+}
+.btn2{
+  position:absolute;
+  top: 10px;
+  right: 20px;
+}
+Link{
+  text-decoration: none;
+} */
+
+
+body {
+  background-color: #f4f7fb;
+  font-family: Arial, sans-serif;
+}
+
+.navbar {
+  min-height: 75px;
+}
+
+.doctor-card {
+  border: none;
+  border-radius: 15px;
+  overflow: hidden;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+  transition: 0.3s;
+}
+
+.doctor-card:hover {
+  transform: translateY(-7px);
+}
+
+.doctor-card img {
+  height: 230px;
+  object-fit: cover;
+  background-color: #e8f0ff;
+}
+
+.doctor-card .card-body {
+  padding: 25px;
+}
+
+.form-container {
+  max-width: 550px;
+  margin: auto;
+  background: white;
+  padding: 35px;
+  border-radius: 15px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
 }

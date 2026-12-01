@@ -10,9 +10,15 @@ import Profile from './Components/Profile'
 import UseState from './Components/UseState'
 import ArithemeticOperations from './Components/ArithemeticOperations'
 import IncrementAndDecrement from './Components/IncrementAndDecrement'
-import Navbar from './DoctorsTemplate/Navbar'
-import Cards from './DoctorsTemplate/Cards'
+// import Navbar from './DoctorsTemplate/Navbar'
+// import Cards from './DoctorsTemplate/Cards'
 import InformationDashboard from './InformationDashboard'
+import DocterApi from './DocterApi'
+import HttpRequest from './HttpRequest'
+import {BrowserRouter,Routes,Route} from 'react-router-dom';
+import Navbar from './Components/Navbar'
+import Home from './Components/Home'
+import AddDoctor from './Components/AddDoctor'
 
 function App() {
   const [count, setCount] = useState(0)
@@ -42,7 +48,18 @@ function App() {
   </div>
   </div> */}
   {/* <ArithemeticOperations></ArithemeticOperations> */}
-  <InformationDashboard></InformationDashboard>
+  {/* <InformationDashboard></InformationDashboard> */}
+  {/* <DocterApi></DocterApi> */}
+  {/* <HttpRequest></HttpRequest> */}
+
+    <BrowserRouter>
+   <Navbar />
+    <Routes>
+    <Route path="/" element={<Home/>}/>
+    <Route path="/adddoctor" element={<AddDoctor />} />
+    <Route path="*" element={<h1>Page not found</h1>}/>
+   </Routes>
+   </BrowserRouter>
   
   </div>
    
@@ -50,3 +67,5 @@ function App() {
 }
 
 export default App
+
+
